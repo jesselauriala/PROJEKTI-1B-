@@ -1,0 +1,15 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    font-size: 1.5rem;
+}
+
+form{
+    border: solid 1px skyblue;
+}
+
+input:focus-visible{
+    background-color: #dde9f7;
+}
