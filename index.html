@@ -1,45 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="fi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Käyttäjäkysely</title>
+    <title>PROJEKTI 1B: Kirjautumislomake käyttäjätarinoiden perusteella</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script src="projekti1b.js" defer></script>
 </head>
 <body>
 
     <main class="container">
 
         <header class="header">
-            <span class="tag">PALAUTEKYSELY</span>
-            <h1 id="otsikko">Kerro meille itsestäsi!</h1>
-            <p id="kuvaus">
+            <span class="tag">Palautekysely</span>
+            <h1 id="heading">Kerro meille itsestäsi!</h1>
+            <p id="description">
                 Haluamme kuulla mielipiteesi. Täytä alla oleva lomake,
                 niin voimme kehittää palveluamme entistä paremmaksi.
             </p>
         </header>
 
-        <form id="kyselylomake">
+        <form id="surveyForm">
 
-            <
+            
             <div class="form-group">
-                <label id="nimisyotto" for="nimi">Koko nimesi</label>
+                <label id="nameInput" for="fullName">Koko nimesi</label>
                 <input
                     type="text"
-                    id="nimi"
-                    name="nimi"
+                    id="fullName"
+                    name="fullName"
                     placeholder="Esim. Matti Meikäläinen"
                     minlength="3"
                     required
                 >
-                <small>Kirjoita etu- ja sukunimesi.</small>
+                
             </div>
 
         
             <div class="form-group">
-                <label id="emailsyotto" for="email">Sähköpostiosoitteesi</label>
+                <label id="emailInput" for="email">Sähköpostiosoitteesi</label>
                 <input
                     type="email"
                     id="email"
@@ -47,28 +46,27 @@
                     placeholder="esimerkki@email.com"
                     required
                 >
-                <small>Anna toimiva sähköpostiosoite.</small>
+                
             </div>
 
             
             <div class="form-group">
-                <label id="ikasyotot" for="ika">Ikäsi</label>
+                <label id="ageInput" for="age">Ikäsi</label>
                 <input
                     type="number"
-                    id="ika"
-                    name="ika"
-                    placeholder="Esim. 25"
+                    id="age"
+                    name="age"
                     min="15"
                     max="100"
                     required
                 >
-                <small>Ikä voi olla 15-100 vuotta.</small>
+                
             </div>
 
             
             <div class="form-group">
-                <label for="pudotus">Mikä kuvaa parhaiten nykyistä tilannettasi?</label>
-                <select id="pudotus" name="tilanne" required>
+                <label for="dropdown">Mikä kuvaa parhaiten nykyistä tilannettasi?</label>
+                <select id="dropdown" name="situation" required>
                     <option value="" disabled selected>Valitse vaihtoehto</option>
                     <option value="opiskelija">Opiskelija</option>
                     <option value="tyossa">Työssäkäyvä</option>
@@ -124,18 +122,16 @@
 
             
             <div class="form-group">
-                <label for="kommentit">Haluatko antaa lisäkommentteja?</label>
+                <label for="comments">Haluatko antaa lisäkommentteja?</label>
                 <textarea
-                    id="kommentit"
-                    name="kommentit"
+                    id="comments"
+                    name="comments"
                     rows="5"
-                    placeholder="Kirjoita ajatuksesi tähän..."
                 ></textarea>
-                
             </div>
 
             
-            <button type="submit" id="laheta">
+            <button type="submit" id="submit">
                 Lähetä vastaukset
             </button>
 
