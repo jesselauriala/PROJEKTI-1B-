@@ -1,4 +1,4 @@
-const form = document.querySelector('#form');
+const form = document.querySelector('#kyselylomake');
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -7,15 +7,15 @@ form.addEventListener('submit', (event) => {
     const name = data.get('nimi');
     const email = data.get('email');
     const age = data.get('ika');
-    getSelectedOption();
-    
-})
-
-// Pudotuslaatikon valinnan poimiminen, testaus kesken
-function getSelectedOption() {
-    const dropdown = document.getElementById('pudotus');
-    const dropIndex = dropdown.selectedIndex;
-    const dropOption = dropdown.options[dropIndex];
-    const dropValue = dropOption.value;
-    console.log(dropValue)
-}
+    const selectedOption = data.get('tilanne');
+    const radioOption = data.get('kayttotiheys');
+    const checkBox = data.get('kiinnostus');
+    const comments = data.get('kommentit');
+    // Jonka jälkeen ne tulostetaan konsoliin
+    console.log(name);
+    console.log(email);
+    console.log(age);
+    console.log(selectedOption);
+    console.log(radioOption);
+    console.log(checkBox);
+    console.log(comments);
