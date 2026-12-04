@@ -12,10 +12,10 @@ form.addEventListener('submit', (event) => {
     const checkBox = data.get('kiinnostus');
     const comments = data.get('kommentit');
     // Jonka jälkeen ne tulostetaan konsoliin
-    console.log(name);
-    console.log(email);
-    console.log(age);
-    console.log(selectedOption);
-    console.log(radioOption);
-    console.log(checkBox);
-    console.log(comments);
+    console.log(`Käyttäjän nimi: ${name}`);
+    console.log(`Käyttäjän sähköposti: ${email}`);
+    console.log(`Käyttäjän ikä: ${age}`);
+    console.log(`Elämäntila: ${selectedOption}`);
+    console.log(`Käyttää palvelua ${radioOption}`);
+    console.log(`Kiinnostuksen kohde: ${checkBox}`);
+    console.log(`Käyttäjän kommentit: ${comments}`);
