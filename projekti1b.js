@@ -4,13 +4,13 @@ form.addEventListener('submit', (event) => {
     event.preventDefault();
     // Kenttävalinnat poimitaan //
     const data = new FormData(event.currentTarget);
-    const name = data.get('fullname');
+    const name = data.get('fullName');
     const email = data.get('email');
-    const age = data.get('ika');
+    const age = data.get('age');
     const selectedOption = data.get('situation');
     const radioOption = data.get('frequency');
-    const checkBox = data.get('interest');
-    const comments = data.get('kommentit');
+    const checkBox = data.get('interests');
+    const comments = data.get('comments');
     // Jonka jälkeen ne tulostetaan konsoliin
     console.log(`Käyttäjän nimi: ${name}`);
     console.log(`Käyttäjän sähköposti: ${email}`);
