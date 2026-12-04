@@ -1,4 +1,4 @@
-const form = document.querySelector('#kyselylomake');
+const form = document.querySelector('#surveyForm');
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -19,6 +19,6 @@ form.addEventListener('submit', (event) => {
     console.log(`Käyttää palvelua ${radioOption}`);
     console.log(`Kiinnostuksen kohde: ${checkBox}`);
     console.log(`Käyttäjän kommentit: ${comments}`);
-})
+});
 
 
